@@ -17,6 +17,8 @@ window.addEventListener('beforeunload', () => {
 
 const translations = {
   en: {
+    'nav.features': 'Features',
+    'nav.install': 'Install',
     'announce': 'Figma icon library → GitHub, in a single commit.',
     'hero.title.1': 'Design your icons',
     'hero.title.2': 'Ship them as code',
@@ -75,6 +77,8 @@ const translations = {
     'footer.desc': 'MIT License · Built by <a href="https://github.com/KinyooZ" target="_blank" rel="noopener">KinyooZ</a>',
   },
   zh: {
+    'nav.features': '功能',
+    'nav.install': '安装',
     'announce': 'Figma 图标库 → GitHub，一次 commit 完成。',
     'hero.title.1': '设计你的图标',
     'hero.title.2': '以代码形式交付',

@@ -26,6 +26,11 @@ jobs:
         with:
           ref: ${{ github.event_name == 'release' && 'main' || github.ref }}
 
+      - name: Version the translation script by content
+        run: |
+          version=$(git rev-parse HEAD:site/script.js)
+          sed -i "s|script[.]js|script.js?v=$version|" site/index.html
+
       - name: Link the latest stable plugin ZIP
         env:
           GH_TOKEN: ${{ github.token }}
