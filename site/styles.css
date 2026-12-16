@@ -960,6 +960,32 @@ section {
   white-space: normal;
 }
 
+.btn-install {
+  background: var(--bg-raised);
+  border-color: var(--border);
+  color: var(--text-secondary);
+  font-family: Inter, system-ui, sans-serif;
+  min-width: auto;
+  padding: 6px 12px;
+  gap: 6px;
+  font-size: 12px;
+  line-height: 18px;
+  white-space: nowrap;
+  border-radius: 5px;
+}
+
+.btn-install:hover,
+.btn-install:focus-visible {
+  background: var(--bg-card);
+  border-color: var(--border-hover);
+  color: var(--text);
+}
+
+.btn-install svg {
+  width: 14px;
+  height: 14px;
+}
+
 .install-hint {
   color: var(--text-tertiary);
   font-size: 13px;
