@@ -6,6 +6,8 @@ on:
     paths:
       - 'site/**'
       - '.github/workflows/deploy-site.yml'
+  release:
+    types: [published, released, edited]
   workflow_dispatch:
 
 permissions:
@@ -21,6 +23,21 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'release' && 'main' || github.ref }}
+
+      - name: Link the latest stable plugin ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          url=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '
+            .tag_name as $tag | .assets[]
+            | select(.name == ("figma-icon-manager-" + $tag + ".zip"))
+            | .browser_download_url')
+          test -n "$url"
+          export url
+          perl -pi -e 's{https://github\.com/KinyooZ/figma-icon-manager/releases/download/[^"]+}{$ENV{url}}' site/index.html
+          grep -Fq "$url" site/index.html
 
       - name: Deploy to gh-pages branch
         uses: peaceiris/actions-gh-pages@v4
