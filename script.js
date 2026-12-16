@@ -17,6 +17,8 @@ window.addEventListener('beforeunload', () => {
 
 const translations = {
   en: {
+    'nav.features': 'Features',
+    'nav.install': 'Install',
     'announce': 'Figma icon library → GitHub, in a single commit.',
     'hero.title.1': 'Design your icons',
     'hero.title.2': 'Ship them as code',
@@ -65,9 +67,8 @@ const translations = {
     'code.generated': 'Generated',
     'label.install': 'GET STARTED',
     'install.title': 'Start using it now',
-    'install.download': 'Download the latest release',
-    'install.download.cta': 'Open Releases page →',
-    'install.download.hint': 'Download <code>figma-icon-manager-vX.Y.Z.zip</code> and unzip it',
+    'install.download': 'Download the plugin',
+    'install.download.hint': 'Unzip the downloaded ZIP file.',
     'install.import': 'In Figma: Plugins → Development → Import plugin from manifest...',
     'install.import.hint': 'Pick the <code>manifest.json</code> inside the unzipped folder',
     'install.dev.tag': 'FOR DEVELOPERS',
@@ -75,6 +76,8 @@ const translations = {
     'footer.desc': 'MIT License · Built by <a href="https://github.com/KinyooZ" target="_blank" rel="noopener">KinyooZ</a>',
   },
   zh: {
+    'nav.features': '功能',
+    'nav.install': '安装',
     'announce': 'Figma 图标库 → GitHub，一次 commit 完成。',
     'hero.title.1': '设计你的图标',
     'hero.title.2': '以代码形式交付',
@@ -123,9 +126,8 @@ const translations = {
     'code.generated': '生成的文件',
     'label.install': '开始使用',
     'install.title': '现在开始使用',
-    'install.download': '下载最新 Release',
-    'install.download.cta': '打开 Releases 页 →',
-    'install.download.hint': '下载 <code>figma-icon-manager-vX.Y.Z.zip</code> 并解压',
+    'install.download': '下载插件',
+    'install.download.hint': '下载完成后，解压 ZIP 文件。',
     'install.import': '在 Figma 中：Plugins → Development → Import plugin from manifest...',
     'install.import.hint': '选择解压后文件夹里的 <code>manifest.json</code>',
     'install.dev.tag': '开发者流程',

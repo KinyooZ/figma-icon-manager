@@ -29,9 +29,9 @@
           <span class="brand-name">icon-manager</span>
         </a>
         <nav class="topnav-links">
-          <a href="#features">Features</a>
-          <a href="#howto">How it works</a>
-          <a href="#install">Install</a>
+          <a href="#features" data-i18n="nav.features">Features</a>
+          <a href="#howto" data-i18n="howto.title">How it works</a>
+          <a href="#install" data-i18n="nav.install">Install</a>
           <a
             href="https://github.com/KinyooZ/figma-icon-manager"
             target="_blank"
@@ -460,19 +460,21 @@
 
           <div class="install-step">
             <span class="install-num">01</span>
-            <span data-i18n="install.download">Download the latest release</span>
+            <span data-i18n="install.download">Download the plugin</span>
           </div>
           <div class="install-cmd">
             <div class="install-cmd-row install-cmd-row--link">
               <a
-                class="install-link"
-                href="https://github.com/KinyooZ/figma-icon-manager/releases/latest"
-                target="_blank"
-                rel="noopener"
-                data-i18n="install.download.cta"
-              >Open Releases page →</a>
+                class="btn btn-primary"
+                href="https://github.com/KinyooZ/figma-icon-manager/releases/download/v1.2.1/figma-icon-manager-v1.2.1.zip"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
+                </svg>
+                <span data-i18n="cta.download">Download latest</span>
+              </a>
               <span class="install-hint" data-i18n="install.download.hint">
-                Download <code>figma-icon-manager-vX.Y.Z.zip</code> and unzip it
+                Unzip the downloaded ZIP file.
               </span>
             </div>
           </div>
@@ -559,6 +561,6 @@
       </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=0aaa327d40064ade80982dcd547c8c0b3a5e03ef"></script>
   </body>
 </html>
