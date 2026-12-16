@@ -402,7 +402,7 @@ body {
   background: #e8e8e8;
 }
 
-/* ---------- Arrow slide on primary button hover ----------
+/* ---------- Arrow slide on GitHub button hover ----------
  * Replay-on-hover + no-revert trick:
  * The element's DEFAULT state equals the ANIMATION'S END state.
  * So when :hover is lost, the animation is removed and the element
@@ -440,10 +440,10 @@ body {
 .btn-arrow--out { transform: translateX(200%); }
 .btn-arrow--in  { transform: translateX(0); }
 
-.btn-primary:hover .btn-arrow--out {
+.btn-secondary:hover .btn-arrow--out {
   animation: arrow-slot-out 0.4s cubic-bezier(0.5, 0, 0.2, 1);
 }
-.btn-primary:hover .btn-arrow--in {
+.btn-secondary:hover .btn-arrow--in {
   animation: arrow-slot-in 0.4s cubic-bezier(0.5, 0, 0.2, 1);
 }
 
@@ -458,8 +458,8 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .btn-primary:hover .btn-arrow--out,
-  .btn-primary:hover .btn-arrow--in { animation: none; }
+  .btn-secondary:hover .btn-arrow--out,
+  .btn-secondary:hover .btn-arrow--in { animation: none; }
 }
 
 .btn-secondary {
