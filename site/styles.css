@@ -960,20 +960,6 @@ section {
   white-space: normal;
 }
 
-.install-link {
-  color: var(--text);
-  font-weight: 500;
-  text-decoration: none;
-  border-bottom: 1px solid var(--border-hover);
-  padding-bottom: 1px;
-  transition: border-color 0.15s ease, color 0.15s ease;
-}
-
-.install-link:hover {
-  color: var(--text);
-  border-bottom-color: var(--text);
-}
-
 .install-hint {
   color: var(--text-tertiary);
   font-size: 13px;
